@@ -96,7 +96,7 @@ To use your own climate data, replace the two `.nc` file paths in **Section 2** 
 
 ## Results
 
-The notebook prints a full model leaderboard (RMSE, MAE, R², accuracy %) and saves a benchmark bar chart to `figures/30_final_benchmark.png`. See `tsa.pdf` for the full write-up of findings, including the observed advantage of EWS-augmented SARIMAX over plain SARIMA and the performance of the hybrid ensemble relative to any single model family.
+The notebook prints a full model leaderboard (RMSE, MAE, R², accuracy %) and saves a benchmark bar chart to `figures/30_final_benchmark.png`. See `climate_tipping_point_ews.pdf` for the full write-up of findings, including the observed advantage of EWS-augmented SARIMAX over plain SARIMA and the performance of the hybrid ensemble relative to any single model family.
 
 ## Limitations & Caveats
 
